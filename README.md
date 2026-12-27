@@ -1,6 +1,6 @@
 # 🛡️ PolicyGuard RAG — Grounded Corporate Policy Assistant
 
-A lightweight, auditable Retrieval-Augmented Generation (RAG) chatbot built with **Python**, **Google Gemini (`gemini-2.5-flash`)**, **Hybrid Retrieval (BM25 + TF-IDF)**, and **Streamlit**.
+A lightweight, auditable Retrieval-Augmented Generation (RAG) chatbot built with **Python**, **Google Gemini (`gemini-3.5-flash-lite`)**, **Hybrid Retrieval (BM25 + TF-IDF)**, and **Streamlit**.
 
 ## Key Features
 - **Numeric Precision Guardrails:** Distinguishes active policies (`12 days` annual leave) from deprecated historical notes (`21 days` legacy contractor rule) using section-level metadata tagging and Pydantic structured outputs.
